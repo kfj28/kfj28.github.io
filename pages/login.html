@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>Student login | NUIST Campus Guide</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/site.js" defer></script>
+</head>
+<body class="login">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><span class="seal"><img src="../images/logo.png" width="190" height="44" alt=""></span>NUIST <span>Campus Guide</span></a>
+      <nav aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="campus-info.html">Campus info</a>
+      <a href="text-formatting.html">About</a>
+      <a href="multimedia.html">Media</a>
+      <a href="registration.html">Register</a>
+      <a href="login.html" aria-current="page">Log in</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+<section class="container demo">
+    <p class="kicker">Form practice</p>
+    <h1>Student login</h1>
+    <p class="notice">Classroom demo only. Use made-up details. The sample password is locked. Nothing is saved or sent.</p>
+    <form autocomplete="off" data-demo="login">
+      
+      <label for="email">Email address</label>
+      <input id="email" type="email" placeholder="student@example.org" required maxlength="95">
+      <label for="password">Sample password (read-only)</label>
+      <input id="password" type="password" value="demo-only" autocomplete="off" readonly>
+      
+      <div class="buttons">
+        <button class="action transform-hover" type="submit">Log in</button>
+        <button type="reset" class="secondary">Clear form</button>
+      </div>
+      <output role="status" aria-live="polite"></output>
+      <div class="switch"><a href="registration.html">Go to registration →</a></div>
+    </form>
+  </section>
+  </main>
+  <footer class="wrap foot"><span>NUIST Campus Guide &nbsp; / &nbsp; Student project · Unofficial</span><a href="contact.html">Contact &amp; directions ↗</a></footer>
+</body>
+</html>
